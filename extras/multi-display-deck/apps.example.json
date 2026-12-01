@@ -1,0 +1,85 @@
+[
+  {
+    "id": "chatgpt",
+    "label": "ChatGPT",
+    "color": "#10a37f",
+    "emoji": "🤖",
+    "cmd": "shell:AppsFolder\\OpenAI.Codex_2p2nqsd0c76g0!App",
+    "procs": ["ChatGPT", "Codex"]
+  },
+  {
+    "id": "antigravity",
+    "label": "Antigravity",
+    "color": "#6366f1",
+    "emoji": "🚀",
+    "cmd": "%LOCALAPPDATA%\\Programs\\antigravity\\Antigravity.exe",
+    "procs": ["Antigravity"],
+    "pathLike": "*\\antigravity\\*"
+  },
+  {
+    "id": "chrome",
+    "label": "Chrome",
+    "color": "#4285f4",
+    "emoji": "🌐",
+    "cmd": "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe",
+    "procs": ["chrome"]
+  },
+  {
+    "id": "figma",
+    "label": "Figma",
+    "color": "#a259ff",
+    "emoji": "🎨",
+    "cmd": "%LOCALAPPDATA%\\Figma\\Figma.exe",
+    "procs": ["Figma"]
+  },
+  {
+    "id": "antigravity-ide",
+    "label": "Antigravity IDE",
+    "color": "#3b82f6",
+    "emoji": "💻",
+    "cmd": "%LOCALAPPDATA%\\Programs\\Antigravity IDE\\Antigravity IDE.exe",
+    "fallback": "%LOCALAPPDATA%\\Programs\\Antigravity IDE\\_\\Antigravity IDE.exe",
+    "procs": ["Antigravity IDE"],
+    "pathLike": "*\\Antigravity IDE\\*"
+  },
+  {
+    "id": "jiosphere",
+    "label": "JioSphere",
+    "color": "#0078ff",
+    "emoji": "🧭",
+    "cmd": "%LOCALAPPDATA%\\Jio\\JioSphere\\Application\\JioSphere.exe",
+    "procs": ["JioSphere"]
+  },
+  {
+    "id": "openmausbot",
+    "label": "OpenMausBot",
+    "color": "#f97316",
+    "emoji": "🐭",
+    "cmd": "%LOCALAPPDATA%\\Programs\\openmausbot\\OpenMausBot.exe",
+    "procs": ["OpenMausBot"]
+  },
+  {
+    "id": "wisprflow",
+    "label": "Wispr Flow",
+    "color": "#ec4899",
+    "emoji": "🎙️",
+    "cmd": "%LOCALAPPDATA%\\WisprFlow\\Wispr Flow.exe",
+    "procs": ["Wispr Flow"]
+  },
+  {
+    "id": "terminal",
+    "label": "Terminal",
+    "color": "#4b5563",
+    "emoji": "⌨️",
+    "cmd": "wt.exe",
+    "procs": ["WindowsTerminal"]
+  },
+  {
+    "id": "blip",
+    "label": "Blip",
+    "color": "#8b5cf6",
+    "emoji": "⚡",
+    "cmd": "shell:AppsFolder\\BlipStudioInc.BlipApp_eydxbjyejh39j!Blip",
+    "procs": ["Blip"]
+  }
+]
